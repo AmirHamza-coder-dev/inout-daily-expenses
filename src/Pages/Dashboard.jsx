@@ -32,14 +32,19 @@ const Dashboard = () => {
 
         <div className="pt-23   flex justify-between col-span-3 w-full">
           <div className="flex gap-2 justify-center items-center">
-            <p className="text-lg md:text-xl font-bold text-gray-800">savings</p>
+            <p className="text-lg md:text-xl font-bold text-gray-800">
+              savings
+            </p>
             <span className="text-[9px] md:text-[12px] text-gray-400 px-1 rounded-md bg-gray-200">
               SAVINGS
             </span>
           </div>
           <div>
-            <Link to='/' className="flex gap-1 items-center px-3 py-2 md:px-4 md:py-2.5  bg-black text-white text-[10px] md:text-sm  rounded cursor-pointer">
-              <CiCirclePlus className="text-sm md:text-lg "/>
+            <Link
+              to="/"
+              className="flex gap-1 items-center px-3 py-2 md:px-4 md:py-2.5  bg-black text-white text-[10px] md:text-sm  rounded cursor-pointer"
+            >
+              <CiCirclePlus className="text-sm md:text-lg " />
               NEW ENTTRY
             </Link>
           </div>
@@ -49,18 +54,14 @@ const Dashboard = () => {
         <div className="col-span-3">
           <div className="col-span-2 bg-white rounded-xl shadow-sm  overflow-hidden">
             <div className=" bg-gray-100 text-gray-500 text-xs md:text-sm font-medium px-4 py-3 border border-gray-200 ">
-             
-             <ul>
-              <li className="grid grid-cols-4">
-                <Link to='/'>DATE</Link>
-                <Link to='/'>RECEIVED</Link>
-                <Link t0='/'>SPENT</Link>
-                <Link to='/'>REMARK</Link>
-              </li>
-               
-             </ul>
-             
-             
+              <ul>
+                <li className="grid grid-cols-4">
+                  <Link to="/">DATE</Link>
+                  <Link to="/">RECEIVED</Link>
+                  <Link t0="/">SPENT</Link>
+                  <Link to="/">REMARK</Link>
+                </li>
+              </ul>
             </div>
 
             <div className="flex items-center justify-center h-32 text-gray-400 text-sm">
