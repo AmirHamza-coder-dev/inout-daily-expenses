@@ -6,7 +6,7 @@ import { Link } from "react-router";
 const Sidebar = () => {
   return (
     <div className="container">
-      <div className=" bg-white shadow-sm p-4 rounded-lg">
+      <div className=" bg-white shadow-sm   p-4 rounded-lg">
         <Link
           className=" shadow-sm flex items-center  rounded-lg justify-center"
           to="/"
@@ -19,9 +19,9 @@ const Sidebar = () => {
         </p>
 
         <div className="md:flex items-center justify-between   pt-4">
-          <p className="text-[14px] text-gray-400 tracking-wide sm:hidden md:block">ACCOUNTS</p>
-          <button className="text-[14px] text-gray-400 tracking-wide cursor-pointer border border-gray-100 rounded shadow-sm md:hidden sm:block">Add Accounts</button>
-          <button className="sm:hidden md:block text-xl cursor-pointer">+</button>
+          <p className="text-[14px] text-gray-400 sm:hidden md:block">ACCOUNTS</p>
+          <Link to='account'  className="text-[14px] text-center text-gray-400 tracking-wide border border-gray-100 rounded shadow-sm md:hidden sm:block">Add Accounts</Link>
+          <Link to='account' className="sm:hidden md:block text-xl cursor-pointer">+</Link>
         </div>
 
         <div className="mt-9">
@@ -39,9 +39,9 @@ const Sidebar = () => {
 
 
 
-      <div className="bg-white flex mt-8 items-center justify-center gap-3 shadow-sm  rounded py-2.5 px-7 ">
+      <div className="bg-white flex mt-6 md:mt-8 items-center justify-center gap-3 shadow-sm  rounded py-2.5 px-7 ">
         <PiSignInBold className="hidden text-gray-800 md:block" />
-        <Link to='/' className="text-xs font-medium text-gray-800 md:text-lg md:font-bold" >SIGN IN WITH GOOGLE</Link>
+        <Link className="text-xs font-medium text-gray-800 md:text-lg md:font-bold" >SIGN IN WITH GOOGLE</Link>
       </div>
 
 

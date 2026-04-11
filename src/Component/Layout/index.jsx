@@ -1,12 +1,16 @@
-import React from 'react'
-import { Outlet } from 'react-router'
+import { Outlet } from "react-router";
+import Sidebar from "../Sidebar";
+import SummaryBox from "../SummaryBox";
+import Dashboard from "../../Pages/Dashboard";
+
 
 const Layout = () => {
   return (
     <>
-      <Outlet/>
+    
+  <Outlet />
     </>
-  )
-}
+  );
+};
 
-export default Layout
+export default Layout;

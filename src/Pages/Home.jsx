@@ -1,6 +1,7 @@
 import React from 'react'
 import Sidebar from '../Component/Sidebar'
 import Dashboard from './Dashboard'
+import CreateAccount from '../Component/CreateAccount'
 
 
 const Home = () => {
@@ -10,13 +11,16 @@ const Home = () => {
        
        
        <div className='col-span-3 '>
-         <Sidebar/>         
+         <Sidebar/>  
+         {/* <CreateAccount/>        */}
        </div>
 
 
        <div className='col-span-9 '>
         <Dashboard/>
        </div>
+
+    
 
       
     </div>
